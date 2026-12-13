@@ -1,0 +1,14 @@
+# Only the Next.js website is deployed to Vercel.
+backend/
+demo-video/
+.marka-backups/
+.claude/
+dist/
+.next/
+.vinext/
+.wrangler/
+.sites-runtime/
+node_modules/
+docs/
+*.command
+start.sh

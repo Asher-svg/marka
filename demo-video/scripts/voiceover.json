@@ -1,0 +1,14 @@
+{
+  "voice": "en-US-EmmaNeural",
+  "rate": "+8%",
+  "scenes": [
+    {"id": "Title", "text": "Meet Marka. AI-assisted exam grading, where the teacher stays in charge."},
+    {"id": "Problem", "text": "Marking hundreds of handwritten scripts? That takes days. Marka does the first pass, so you can focus on the decisions that actually matter."},
+    {"id": "Clean", "text": "Just snap a photo or upload a scan. Marka flattens the page, straightens it, and checks it's readable. And your original is always kept."},
+    {"id": "Read", "text": "Then it reads every line and finds each question, so every answer gets cropped and marked on its own."},
+    {"id": "Suggest", "text": "The AI looks at the answer, your rubric, and your course notes, and every mark comes with a reason. Not confident enough? It sends the answer straight to you."},
+    {"id": "Decide", "text": "And look, it got one wrong. There's no inversion bubble on that gate. You change one mark, approve eight out of ten, and only your mark counts."},
+    {"id": "Release", "text": "Grades come only from approved marks. When everything's checked, release the results, and every student gets their own private access code."},
+    {"id": "End", "text": "Marka. AI suggests. Teachers decide."}
+  ]
+}

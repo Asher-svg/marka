@@ -1,0 +1,266 @@
+{
+ "photo": {
+  "quality": {
+   "blur": 179.8,
+   "brightness": 243.5,
+   "contrast": 145.0,
+   "skew": 2.0,
+   "perspective": true,
+   "ok": true,
+   "issues": []
+  },
+  "w": 1391,
+  "h": 1668
+ },
+ "page": {
+  "w": 1240,
+  "h": 1754,
+  "lines": [
+   {
+    "text": "CS-203 MidtermCandidate 0",
+    "box": [
+     810,
+     46,
+     1239,
+     75
+    ],
+    "confidence": 0.856
+   },
+   {
+    "text": "Question1",
+    "box": [
+     90,
+     150,
+     352,
+     194
+    ],
+    "confidence": 0.853
+   },
+   {
+    "text": "Boolean expression:",
+    "box": [
+     112,
+     248,
+     447,
+     288
+    ],
+    "confidence": 0.905
+   },
+   {
+    "text": "Y = (A.B)' = NOT (AAND B)",
+    "box": [
+     143,
+     298,
+     823,
+     364
+    ],
+    "confidence": 0.862
+   },
+   {
+    "text": "Truthtable:",
+    "box": [
+     112,
+     410,
+     314,
+     442
+    ],
+    "confidence": 0.872
+   },
+   {
+    "text": "Gatediagram:",
+    "box": [
+     113,
+     857,
+     369,
+     899
+    ],
+    "confidence": 0.863
+   },
+   {
+    "text": "ANDgate,outputY",
+    "box": [
+     745,
+     977,
+     1041,
+     1020
+    ],
+    "confidence": 0.886
+   }
+  ],
+  "region": [
+   0,
+   138,
+   1240,
+   1754
+  ],
+  "ocr_conf": 0.871
+ },
+ "question": {
+  "prompt": "Write the Boolean expression, the truth table and the gate diagram for a two-input NAND gate.",
+  "criteria": [
+   {
+    "label": "Boolean expression",
+    "max": 3.0,
+    "desc": "States Y = (A.B)' including the output inversion (NOT / complement)."
+   },
+   {
+    "label": "Truth table",
+    "max": 4.0,
+    "desc": "All four input combinations with correct outputs; output is 0 only for A=1, B=1."
+   },
+   {
+    "label": "Gate diagram",
+    "max": 3.0,
+    "desc": "AND gate shape with inversion bubble at the output; inputs A, B and output Y labelled."
+   }
+  ]
+ },
+ "eval": {
+  "scores": [
+   {
+    "criterion_id": 1,
+    "label": "Boolean expression",
+    "score": 3.0,
+    "max": 3.0,
+    "reason": "The student correctly states the Boolean expression as Y = (A.B)', which is the complement of the AND operation.",
+    "evidence": "The student correctly states the Boolean expression as Y = (A.B)', which is the complement of the AND operation."
+   },
+   {
+    "criterion_id": 2,
+    "label": "Truth table",
+    "score": 4.0,
+    "max": 4.0,
+    "reason": "The student has provided a truth table with all four input combinations and the correct outputs, matching the truth table provided in the reference answer.",
+    "evidence": "The student has provided a truth table with all four input combinations and the correct outputs, matching the truth table provided in the reference answer."
+   },
+   {
+    "criterion_id": 3,
+    "label": "Gate diagram",
+    "score": 3.0,
+    "max": 3.0,
+    "reason": "The student has correctly drawn a gate diagram for an AND gate with an inversion bubble at the output, matching the diagram provided in the reference answer.",
+    "evidence": "The student has correctly drawn a gate diagram for an AND gate with an inversion bubble at the output, matching the diagram provided in the reference answer."
+   }
+  ],
+  "confidence": 0.7,
+  "reasons": [
+   "Confidence 0.70 is below the review threshold 0.75",
+   "Flagged: incomplete",
+   "Flagged: instructions in answer"
+  ],
+  "provider": "local",
+  "model": "qwen2.5vl:3b",
+  "sources": [
+   "dld-unit2-notes.md",
+   "dld-unit2-notes.md",
+   "dld-unit2-notes.md",
+   "dld-unit2-notes.md"
+  ]
+ },
+ "results": {
+  "stats": {
+   "count": 3,
+   "mean": 15.33,
+   "median": 18.0,
+   "stdev": 5.25,
+   "min": 8.0,
+   "max": 20.0,
+   "max_total": 20.0
+  },
+  "distribution": {
+   "A": 2,
+   "F": 1
+  },
+  "rows": [
+   {
+    "candidate_no": "021",
+    "question_totals": [
+     8.0,
+     null
+    ],
+    "total": 8.0,
+    "percent": 40.0,
+    "grade": "",
+    "complete": false
+   },
+   {
+    "candidate_no": "028",
+    "question_totals": [
+     null,
+     null
+    ],
+    "total": 0,
+    "percent": 0.0,
+    "grade": "",
+    "complete": false
+   },
+   {
+    "candidate_no": "034",
+    "question_totals": [
+     null,
+     null
+    ],
+    "total": 0,
+    "percent": 0.0,
+    "grade": "",
+    "complete": false
+   },
+   {
+    "candidate_no": "041",
+    "question_totals": [
+     10.0,
+     10.0
+    ],
+    "total": 20.0,
+    "percent": 100.0,
+    "grade": "A",
+    "complete": true
+   },
+   {
+    "candidate_no": "052",
+    "question_totals": [
+     10.0,
+     8.0
+    ],
+    "total": 18.0,
+    "percent": 90.0,
+    "grade": "A",
+    "complete": true
+   },
+   {
+    "candidate_no": "063",
+    "question_totals": [
+     5.0,
+     3.0
+    ],
+    "total": 8.0,
+    "percent": 40.0,
+    "grade": "F",
+    "complete": true
+   }
+  ],
+  "agreement": {
+   "answers": 7,
+   "mae": 2.143,
+   "exact": 0.286,
+   "within_one": 0.286,
+   "pearson": 0.134,
+   "qwk": 0.053,
+   "routed_to_review": 1.0,
+   "changed_when_confident": null,
+   "changed_when_flagged": 0.857
+  },
+  "questions": [
+   {
+    "id": 1,
+    "number": 1,
+    "max": 10.0
+   },
+   {
+    "id": 2,
+    "number": 2,
+    "max": 10.0
+   }
+  ]
+ }
+}
